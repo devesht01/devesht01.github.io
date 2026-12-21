@@ -28,7 +28,7 @@ author:
   pronouns         : "he/him"
   bio              : #
   location         : "Princeton, NJ"
-  employer         : "WWP High School South"
+  employer         : "WWP South"
   uri              : "https://devesht01.github.io"
   email            : "deveshtiwari2705@gmail.com" 
 
@@ -75,12 +75,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
   conferences:
-    title: 'Conference Papers'
+    title: 'Papers'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

@@ -7,4 +7,4 @@ redirect_from:
   - /resume
 ---
 
-Coming soon
+Coming soon!
