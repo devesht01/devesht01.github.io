@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 Hi! I'm a senior at West Windsor-Plainsboro High School South.
-My research interests lie in **AI personalization and safety**: how can we create models that adapt to individual users while keeping them trustworthy?
+My research interests lie in **AI personalization and safety**. Specifically, how can we create models that adapt to individual users while keeping them trustworthy?
 
 On the personalization side, I study how underlying preferences can transfer across various areas of life (**cross-domain personalization**). I sole-authored [CrossMemBench](https://openreview.net/forum?id=2BbJhtU7wa) (Lifelong Agents workshop, COLM 2026), a benchmark to test cross-domain transfer in memory systems, mentored by [Professor Yongfeng Zhang](https://yongfeng.me/) of Rutgers University. I then created [MemXD](https://openreview.net/forum?id=UBrkXnQxEq) (PALM workshop, NeurIPS 2026), a memory system that focuses specifically on cross-domain transfer. At the Student Research Institute at Harvard's OpenBio Laboratory, mentored by [Rishi Upadhyay](https://web.cs.ucla.edu/~rishiu/) of UCLA, I developed TraitForge, a training-free method that helps role-playing LLMs stay in character, forthcoming in the STEM Fellowship Journal.
 
